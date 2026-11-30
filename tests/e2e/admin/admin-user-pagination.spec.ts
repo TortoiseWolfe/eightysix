@@ -17,9 +17,10 @@
 
 import { test, expect } from '@playwright/test';
 import { createClient } from '@supabase/supabase-js';
+import { TEST_PASSWORD } from '../../helpers/test-password';
 
 const ADMIN_EMAIL = 'test@example.com';
-const ADMIN_PASSWORD = 'TestPassword123!';
+const ADMIN_PASSWORD = TEST_PASSWORD;
 
 // Next.js basePath — empty in local dev, '/eightysix' in CI/prod
 const BP = process.env.NEXT_PUBLIC_BASE_PATH || '';
