@@ -20,7 +20,7 @@ import { test, expect } from '@playwright/test';
 import { createClient } from '@supabase/supabase-js';
 
 const ADMIN_EMAIL = 'test@example.com';
-const ADMIN_PASSWORD = 'TestPassword123!';
+const ADMIN_PASSWORD = (process.env.TEST_USER_PRIMARY_PASSWORD ?? '');
 
 // Next.js basePath — all routes must be prefixed
 const BP = '/eightysix';

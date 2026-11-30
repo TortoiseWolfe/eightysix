@@ -38,7 +38,7 @@ Deployed to GitHub Pages (static). No server-side API routes (`src/app/api/` doe
 
 - Leaflet CSS: import it only in map components, never in `globals.css` (breaks Tailwind loading). Restart the container after CSS changes.
 - Touch targets: `min-h-11 min-w-11` (44px, mobile-first).
-- Test user: `test@example.com` / `TestPassword123!`. Optional secondary via `TEST_USER_SECONDARY_EMAIL` / `_PASSWORD` in `.env`.
+- Test user: `test@example.com` / `<test-password-from-your-env-file>`. Optional secondary via `TEST_USER_SECONDARY_EMAIL` / `_PASSWORD` in `.env`.
 - CI/CD secrets list lives in `README.md` (repo Settings → Secrets and variables → Actions).
 - Feature/docs pointers: `docs/` (AUTH-SETUP, messaging, SECURITY, TESTING, CREATING_COMPONENTS, FORKING), PRP flow in `docs/prp-docs/` (branch via `./scripts/prp-to-feature.sh`).
 

@@ -22,7 +22,7 @@ import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { STALE_THRESHOLD_MS } from '../../../src/components/organisms/AdminConversationList/AdminConversationList';
 
 const ADMIN_EMAIL = 'test@example.com';
-const ADMIN_PASSWORD = 'TestPassword123!';
+const ADMIN_PASSWORD = (process.env.TEST_USER_PRIMARY_PASSWORD ?? '');
 
 const BP = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
